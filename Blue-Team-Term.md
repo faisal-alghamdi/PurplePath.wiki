@@ -2,6 +2,11 @@
 
 blocks any network traffic that matches present rules and attack signatures.
 
+# Network Detection and Response (NDR) 
+is technology emerged in the early 2010s to identify and stop evasive network threats that couldn't be easily blocked using known attack patterns or signatures. NDR, also referred to as network traffic analysis (NTA), technology uses machine learning and behavioral analytics to monitor network traffic and develop a baseline of activity. Then they discover anomalous activity associated with malware, targeted attacks, insider abuse, and risky behavior.
+
+NDR solutions allow organizations to recognize unusual traffic that indicate command and control, lateral movement, exfiltration, and malware activity. They analyze north-south traffic between internal hosts and the internet, but they also inspect east-west traffic between internal hosts, including internal servers, to accurately identify attacks.
+
 
 # Access Control List (ACL)
 A mechanism that implements access control for a system resource by listing the identities of the system entities that are permitted to access the resource.
