@@ -29,3 +29,7 @@ Activity monitors aim to prevent virus infection by monitoring for malicious act
 
 # Address Resolution Protocol (ARP)
 Address Resolution Protocol (ARP) is a protocol for mapping an Internet Protocol address to a physical machine address that is recognized in the local network. A table, usually called the ARP cache, is used to maintain a correlation between each MAC address and its corresponding IP address. ARP provides the protocol rules for making this correlation and providing address conversion in both directions.
+
+
+Botnet
+A botnet is a large number of compromised computers that are used to create and send spam or viruses or flood a network with messages as a denial of service attack.
